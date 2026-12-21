@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+<defs>
+    <linearGradient id="b-hoodie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2c65"/>
+      <stop offset=".48" stop-color="#291f47"/>
+      <stop offset="1" stop-color="#17112a"/>
+    </linearGradient>
+    <linearGradient id="b-sleeve" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34265b"/>
+      <stop offset=".55" stop-color="#281e45"/>
+      <stop offset="1" stop-color="#1b1432"/>
+    </linearGradient>
+    <linearGradient id="b-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2ad"/>
+      <stop offset=".28" stop-color="#ffc94f"/>
+      <stop offset=".62" stop-color="#e59b24"/>
+      <stop offset="1" stop-color="#9c6112"/>
+    </linearGradient>
+  </defs>
+<g id="b-body" stroke-linejoin="round" stroke-linecap="round">
+    <!-- neck shadow -->
+    <rect x="242" y="304" width="116" height="108" rx="46" fill="#0b0813"/>
+
+    <!-- hoodie torso -->
+    <path d="M300 322 C 262 322 230 334 194 348 C 130 366 82 410 62 482 C 44 550 28 642 18 720 L 582 720 C 572 642 556 550 538 482 C 518 410 470 366 406 348 C 370 334 338 322 300 322 Z" fill="url(#b-hoodie)" stroke="#07060d" stroke-width="8"/>
+    <path d="M66 478 C 86 422 130 380 190 358" fill="none" stroke="#7560bd" stroke-width="9" opacity=".55"/>
+    <path d="M534 478 C 514 422 470 380 410 358" fill="none" stroke="#7560bd" stroke-width="9" opacity=".42"/>
+
+    <!-- fabric shadows -->
+    <path d="M172 386 C 154 440 158 504 180 552" fill="none" stroke="#0d0918" stroke-width="7" opacity=".62"/>
+    <path d="M428 386 C 446 440 442 504 420 552" fill="none" stroke="#0d0918" stroke-width="7" opacity=".62"/>
+    <path d="M250 480 C 278 496 322 496 350 480" fill="none" stroke="#4d3b86" stroke-width="6" opacity=".45"/>
+    <path d="M266 552 C 284 564 316 564 334 552" fill="none" stroke="#4d3b86" stroke-width="5" opacity=".35"/>
+
+    <!-- sleeves -->
+    <path d="M104 392 C 56 404 26 460 34 524 C 40 572 78 620 142 642 L 170 590 C 136 570 110 542 102 504 C 96 470 108 432 134 414 Z" fill="url(#b-sleeve)" stroke="#07060d" stroke-width="8"/>
+    <path d="M496 392 C 544 404 574 460 566 524 C 560 572 522 620 458 642 L 430 590 C 464 570 490 542 498 504 C 504 470 492 432 466 414 Z" fill="url(#b-sleeve)" stroke="#07060d" stroke-width="8"/>
+    <path d="M66 446 C 50 492 58 542 82 582" fill="none" stroke="#6a56ad" stroke-width="7" opacity=".5"/>
+    <path d="M534 446 C 550 492 542 542 518 582" fill="none" stroke="#6a56ad" stroke-width="7" opacity=".42"/>
+    <path d="M62 510 C 68 552 92 588 128 612" fill="none" stroke="#0d0918" stroke-width="6" opacity=".65"/>
+    <path d="M538 510 C 532 552 508 588 472 612" fill="none" stroke="#0d0918" stroke-width="6" opacity=".65"/>
+
+    <!-- kangaroo pocket: hides both hands -->
+    <path d="M132 642 C 190 614 236 603 300 601 C 364 603 410 614 468 642 L 498 720 L 102 720 Z" fill="#211737" stroke="#07060d" stroke-width="8"/>
+    <path d="M154 646 C 206 624 246 615 300 613" fill="none" stroke="#5a4596" stroke-width="6" opacity=".55"/>
+    <path d="M146 648 C 164 672 170 696 168 720" fill="none" stroke="#0c0916" stroke-width="6" opacity=".7"/>
+    <path d="M454 648 C 436 672 430 696 432 720" fill="none" stroke="#0c0916" stroke-width="6" opacity=".7"/>
+    <path d="M300 612 L 300 720" fill="none" stroke="#0c0916" stroke-width="4" opacity=".35"/>
+
+    <!-- collar band -->
+    <path d="M198 342 C 220 382 256 400 300 402 C 344 400 380 382 402 342 L 426 362 C 398 416 350 444 300 446 C 250 444 202 416 174 362 Z" fill="#181229" stroke="#07060d" stroke-width="7"/>
+    <path d="M208 372 C 232 402 264 420 300 422" fill="none" stroke="#5a4796" stroke-width="5" opacity=".55"/>
+
+    <!-- drawstrings -->
+    <g fill="none">
+      <path d="M264 386 C 250 428 246 474 258 512" stroke="#07060d" stroke-width="13"/>
+      <path d="M264 386 C 250 428 246 474 258 512" stroke="#efe9ff" stroke-width="6"/>
+      <path d="M336 386 C 350 422 352 458 340 492" stroke="#07060d" stroke-width="13"/>
+      <path d="M336 386 C 350 422 352 458 340 492" stroke="#efe9ff" stroke-width="6"/>
+    </g>
+    <g fill="url(#b-gold)" stroke="#3d2205" stroke-width="2.5">
+      <rect x="251" y="508" width="14" height="24" rx="5" transform="rotate(-8 258 520)"/>
+      <rect x="333" y="488" width="14" height="24" rx="5" transform="rotate(7 340 500)"/>
+    </g>
+  </g>
+</svg>

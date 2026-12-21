@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+<defs>
+    <linearGradient id="h-metal" gradientUnits="userSpaceOnUse" x1="178" y1="96" x2="426" y2="336">
+      <stop offset="0" stop-color="#fbfcff"/>
+      <stop offset=".16" stop-color="#d2d8e2"/>
+      <stop offset=".38" stop-color="#929bab"/>
+      <stop offset=".56" stop-color="#727b8d"/>
+      <stop offset=".74" stop-color="#a9b1c0"/>
+      <stop offset=".9" stop-color="#e7ebf2"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="h-hood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#41316f"/>
+      <stop offset=".5" stop-color="#2c214c"/>
+      <stop offset="1" stop-color="#1a1330"/>
+    </linearGradient>
+    <filter id="h-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<g id="h-head" stroke-linejoin="round" stroke-linecap="round">
+    <!-- hood -->
+    <path d="M300 38 C 388 34 450 88 456 176 C 460 238 444 294 420 336 C 402 354 370 364 340 362 L 260 362 C 230 364 198 354 180 336 C 156 294 140 238 144 176 C 150 88 212 34 300 38 Z" fill="url(#h-hood)" stroke="#07060d" stroke-width="8"/>
+    <path d="M196 102 C 226 66 264 48 300 46" fill="none" stroke="#7560bd" stroke-width="6" opacity=".65"/>
+    <path d="M404 86 C 424 114 436 148 442 186" fill="none" stroke="#0c0818" stroke-width="7" opacity=".55"/>
+    <path d="M236 52 C 254 64 270 78 282 96" fill="none" stroke="#0c0818" stroke-width="5" opacity=".7"/>
+    <path d="M364 52 C 346 64 330 78 318 96" fill="none" stroke="#0c0818" stroke-width="5" opacity=".7"/>
+    <path d="M300 40 C 292 58 294 74 300 88" fill="none" stroke="#0c0818" stroke-width="6" opacity=".75"/>
+
+    <!-- dark hood opening -->
+    <path d="M300 74 C 370 72 420 118 426 184 C 430 238 416 282 396 312 C 360 336 240 336 204 312 C 184 282 170 238 174 184 C 180 118 230 72 300 74 Z" fill="#0a0812"/>
+
+    <!-- metal mask -->
+    <path d="M300 92 C 346 92 392 112 408 152 L 414 208 C 416 250 390 286 352 316 C 334 328 316 336 300 338 C 284 336 266 328 248 316 C 210 286 184 250 186 208 L 192 152 C 208 112 254 92 300 92 Z" fill="url(#h-metal)" stroke="#0b0c12" stroke-width="7"/>
+    <path d="M300 92 C 254 92 208 112 192 152 L 186 208 C 184 238 198 268 224 294 C 211 260 206 230 210 198 L 216 154 C 228 122 262 104 300 100 Z" fill="#ffffff" opacity=".38"/>
+    <path d="M300 100 C 336 104 364 124 376 160 L 380 206 C 374 248 342 286 300 302 L 300 338 C 316 336 334 328 352 316 C 390 286 416 250 414 208 L 408 152 C 392 112 346 92 300 92 Z" fill="#1c2230" opacity=".2"/>
+    <path d="M300 102 C 340 102 380 120 396 154 L 402 208 C 404 244 380 278 346 304 C 330 316 314 324 300 326 C 286 324 270 316 254 304 C 220 278 196 244 198 208 L 204 154 C 220 120 260 102 300 102 Z" fill="none" stroke="#4c5666" stroke-width="3" opacity=".75"/>
+
+    <!-- forehead engraving -->
+    <path d="M236 140 C 262 122 338 122 364 140" fill="none" stroke="#4d5666" stroke-width="4"/>
+    <path d="M240 136 C 264 119 336 119 360 136" fill="none" stroke="#ffffff" stroke-width="2" opacity=".6"/>
+    <path d="M300 96 L 300 166" fill="none" stroke="#596272" stroke-width="4"/>
+    <path d="M296 100 L 296 164" fill="none" stroke="#ffffff" stroke-width="2" opacity=".55"/>
+
+    <!-- heavy brows -->
+    <path d="M204 190 L 284 172 L 286 185 L 222 206 Z" fill="#eef1f7" stroke="#3a424f" stroke-width="3"/>
+    <path d="M396 190 L 316 172 L 314 185 L 378 206 Z" fill="#e4e9f1" stroke="#3a424f" stroke-width="3"/>
+
+    <!-- eye sockets -->
+    <path d="M220 196 L 276 200 L 268 228 L 232 224 Z" fill="#07080d" stroke="#2a303a" stroke-width="3"/>
+    <path d="M380 196 L 324 200 L 332 228 L 368 224 Z" fill="#07080d" stroke="#2a303a" stroke-width="3"/>
+
+    <!-- glowing eyes -->
+    <g filter="url(#h-glow)">
+      <path d="M236 204 L 266 207 L 263 217 L 242 215 Z" fill="#ff5a3a"/>
+      <path d="M364 204 L 334 207 L 337 217 L 358 215 Z" fill="#ff5a3a"/>
+    </g>
+    <path d="M244 208 L 262 210 L 260 214 L 247 213 Z" fill="#fff3dd"/>
+    <path d="M356 208 L 338 210 L 340 214 L 353 213 Z" fill="#fff3dd"/>
+
+    <!-- nose bridge -->
+    <path d="M286 182 L 314 182 L 322 246 L 300 264 L 278 246 Z" fill="#7c8596" opacity=".78"/>
+    <path d="M286 182 L 314 182 L 322 246 L 300 264 L 278 246 Z" fill="none" stroke="#3b4350" stroke-width="3"/>
+    <path d="M300 188 L 300 254" fill="none" stroke="#ffffff" stroke-width="4" opacity=".6"/>
+    <path d="M281 250 Q 288 258 296 253 M319 250 Q 312 258 304 253" fill="none" stroke="#161922" stroke-width="4.5"/>
+
+    <!-- cheek lines -->
+    <path d="M278 246 C 258 254 236 252 214 240 M322 246 C 342 254 364 252 386 240" fill="none" stroke="#3b4350" stroke-width="4"/>
+    <path d="M240 258 C 226 258 214 254 204 246 M360 258 C 374 258 386 254 396 246" fill="none" stroke="#ffffff" stroke-width="3" opacity=".4"/>
+
+    <!-- mouth grille -->
+    <path d="M250 268 C 276 279 324 279 350 268 C 346 293 332 307 300 312 C 268 307 254 293 250 268 Z" fill="#08080d" stroke="#2f3540" stroke-width="5"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M268 280 V301 M284 282 V306 M300 283 V308 M316 282 V306 M332 280 V301" stroke="#1b1f27" stroke-width="11"/>
+      <path d="M268 280 V301 M284 282 V306 M300 283 V308 M316 282 V306 M332 280 V301" stroke="#cfd5df" stroke-width="5.5"/>
+      <path d="M266.5 282 V300 M282.5 284 V304 M298.5 285 V306 M314.5 284 V304 M330.5 282 V300" stroke="#ffffff" stroke-width="1.7" opacity=".8"/>
+    </g>
+    <path d="M258 272 C 278 280 322 280 342 272 L 338 284 C 320 290 280 290 262 284 Z" fill="#dfe3eb" stroke="#2f3540" stroke-width="3"/>
+    <path d="M280 276 V287 M300 275 V289 M320 276 V287" fill="none" stroke="#8a93a3" stroke-width="2.5"/>
+    <path d="M270 303 C 286 308 314 308 330 303 L 326 313 C 310 318 290 318 274 313 Z" fill="#aeb6c4" stroke="#2f3540" stroke-width="3"/>
+    <path d="M280 322 Q 300 328 320 322" fill="none" stroke="#f4f6fa" stroke-width="4" opacity=".65"/>
+
+    <!-- wear + rivets -->
+    <path d="M344 144 L 360 136 M350 150 L 362 144 M218 258 L 232 263" fill="none" stroke="#ffffff" stroke-width="2.5" opacity=".5"/>
+    <circle cx="226" cy="150" r="4.4" fill="#f0f3f8" stroke="#343b47" stroke-width="2.2"/><circle cx="224.77" cy="148.77" r="1.41" fill="#ffffff"/>
+    <circle cx="374" cy="150" r="4.4" fill="#f0f3f8" stroke="#343b47" stroke-width="2.2"/><circle cx="372.77" cy="148.77" r="1.41" fill="#ffffff"/>
+    <circle cx="204" cy="244" r="4" fill="#f0f3f8" stroke="#343b47" stroke-width="2.2"/><circle cx="202.88" cy="242.88" r="1.28" fill="#ffffff"/>
+    <circle cx="396" cy="244" r="4" fill="#f0f3f8" stroke="#343b47" stroke-width="2.2"/><circle cx="394.88" cy="242.88" r="1.28" fill="#ffffff"/>
+    <circle cx="236" cy="288" r="4" fill="#f0f3f8" stroke="#343b47" stroke-width="2.2"/><circle cx="234.88" cy="286.88" r="1.28" fill="#ffffff"/>
+    <circle cx="364" cy="288" r="4" fill="#f0f3f8" stroke="#343b47" stroke-width="2.2"/><circle cx="362.88" cy="286.88" r="1.28" fill="#ffffff"/>
+
+    <!-- hood rim folded over the mask edge -->
+    <path d="M176 170 C 168 222 178 280 208 322 C 188 306 170 272 160 228 C 156 204 162 184 176 170 Z" fill="#3b2d65" stroke="#08070f" stroke-width="4"/>
+    <path d="M424 170 C 432 222 422 280 392 322 C 412 306 430 272 440 228 C 444 204 438 184 424 170 Z" fill="#332659" stroke="#08070f" stroke-width="4"/>
+
+    <!-- hood collar resting on the shoulders -->
+    <path d="M180 334 C 214 356 254 370 300 372 C 346 370 386 356 420 334 C 412 366 368 392 300 394 C 232 392 188 366 180 334 Z" fill="#1c1431" stroke="#08070f" stroke-width="6"/>
+    <path d="M212 360 C 240 378 270 386 300 387" fill="none" stroke="#5a4796" stroke-width="5" opacity=".55"/>
+  </g>
+</svg>
